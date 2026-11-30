@@ -6,6 +6,7 @@ import json
 from datetime import datetime, timedelta, timezone
 
 from bge_local import fuse
+from result_paths import result_path, update_index
 
 
 # Each trial changes one factor relative to the original configuration.
@@ -91,9 +92,11 @@ def compare(snapshot):
 
 def render_report(result):
     esc = lambda x: html.escape(str(x), quote=True)
+    title = result.get("organization", {}).get("title", "第一階段：RRF 常數與權重實驗")
+    trials = result.get("trials", TRIALS)
     labels = {"bm25": "BM25 對照", "semantic": "純語義對照",
-              **{t["id"]: t["label"] for t in TRIALS}}
-    trial_by_id = {t["id"]: t for t in TRIALS}
+              **{t["id"]: t["label"] for t in trials}}
+    trial_by_id = {t["id"]: t for t in trials}
     summary = []
     for key, run in result["runs"].items():
         trial = trial_by_id.get(key)
@@ -109,7 +112,7 @@ def render_report(result):
                     + ''.join(f'<td>{run["ranks"][q["id"]] or "前10名外"}</td>'
                               for run in result["runs"].values()) + '</tr>')
         tables = []
-        for trial in TRIALS:
+        for trial in trials:
             lines = []
             for p in q["trials"][trial["id"]][:10]:
                 lines.append(f'<tr class="{"hit" if p["source_overlap"] else ""}"><td>{p["rank"]}</td>'
@@ -129,7 +132,7 @@ def render_report(result):
     th,td{{padding:9px;border:1px solid #ccd8df;text-align:left;vertical-align:top}}th{{background:#183d55;color:white}}
     details{{padding:16px;background:white;margin:16px 0;border:1px solid #ccd8df}}summary{{cursor:pointer;font-weight:bold}}
     .hit{{background:#e1f3e9}}.note{{padding:16px;background:#e6eef5}}a{{color:#075f9b}}.scroll{{overflow-x:auto}}
-    </style><main><h1>第一階段：RRF 常數與權重實驗</h1>
+    </style><main><h1>{esc(title)}</h1>
     <p>來源排名：{esc(result['snapshot_file'])}<br>產生時間：{esc(result['created_at'])}</p>
     <div class="note">固定使用同一份各前20名的排名快照；未重新推論、切塊或修改文件。<br>
     切塊設定：{esc(result['chunking'])}<br>
@@ -155,13 +158,15 @@ def run_experiment(snapshot_file, output_dir):
         chunking=snapshot["chunking"], document_sha256=snapshot.get("document_sha256"),
         testset_sha256=snapshot.get("testset_sha256"), index_signature=snapshot.get("index_signature"),
         pool_per_method=20, hit_rule="source line overlap", cutoff=10,
+        testset=snapshot.get("testset", "未記錄"),
+        model_id=snapshot.get("model_id"), model_revision=snapshot.get("model_revision"),
     )
-    output_dir.mkdir(parents=True, exist_ok=True)
-    stamp = datetime.now(timezone(timedelta(hours=8))).strftime("%Y%m%d_%H%M%S_%f")
-    output = output_dir / f"fusion_{stamp}.json"
+    output = result_path("fusion", result, output_dir)
     output.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     output.with_suffix(".html").write_text(render_report(result), encoding="utf-8")
+    update_index(output_dir)
     for key, run in result["runs"].items():
         print(f"{key}: {json.dumps(run['metrics'], ensure_ascii=False)}")
     print(f"已保存 JSON：{output.resolve()}")
     print(f"瀏覽器報告：{output.with_suffix('.html').resolve()}")
+    return output

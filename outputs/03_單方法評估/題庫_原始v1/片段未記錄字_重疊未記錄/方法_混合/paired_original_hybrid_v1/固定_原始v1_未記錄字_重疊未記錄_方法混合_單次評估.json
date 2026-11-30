@@ -1,0 +1,58 @@
+{
+  "mode": "hybrid",
+  "model": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\models\\bge-m3",
+  "testset": "data\\testsets\\rag_testset_v1.md",
+  "document": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\data\\processed\\10005臺南市雨水下水道檢討規劃報告-38a259a6ddfa.md",
+  "questions": 24,
+  "metrics": {
+    "hit@1": 0.708,
+    "hit@3": 0.75,
+    "hit@5": 0.958,
+    "hit@10": 1.0,
+    "mrr@10": 0.779
+  },
+  "ranks": {
+    "Q01": 5,
+    "Q02": 1,
+    "Q03": 1,
+    "Q04": 1,
+    "Q05": 1,
+    "Q06": 1,
+    "Q07": 1,
+    "Q08": 7,
+    "Q09": 1,
+    "Q10": 1,
+    "Q11": 5,
+    "Q12": 2,
+    "Q13": 4,
+    "Q14": 5,
+    "Q15": 1,
+    "Q16": 1,
+    "Q17": 5,
+    "Q18": 1,
+    "Q19": 1,
+    "Q20": 1,
+    "Q21": 1,
+    "Q22": 1,
+    "Q23": 1,
+    "Q24": 1
+  },
+  "hit_rule": "source line overlap",
+  "rrf_pool": 20,
+  "rrf_constant": 60,
+  "migration": {
+    "original_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\evaluations\\paired_original_hybrid_v1.json",
+    "original_sha256": "d2500e215d9f186810136a765788194bb072ae01f61fcff745cbac26f9007718",
+    "note": "舊檔未記錄的條件保留未記錄；模式以 JSON 內容為準"
+  },
+  "organization": {
+    "category": "eval",
+    "title": "固定_原始v1_未記錄字_重疊未記錄_方法混合_單次評估",
+    "variable": "單一條件紀錄，未在檔案內比較變因",
+    "fixed": {
+      "testset": "原始v1",
+      "chunking": {}
+    },
+    "output_root": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs"
+  }
+}

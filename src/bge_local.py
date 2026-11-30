@@ -14,6 +14,7 @@ import sys
 from pathlib import Path
 
 import local_rag
+from result_paths import ROOT as OUTPUT_ROOT, result_path, timestamp, update_index
 
 
 MODEL_DIR = local_rag.PROJECT_ROOT / "models/bge-m3"
@@ -145,7 +146,7 @@ def retrieve(question, limit=5, mode="semantic"):
     return semantic[:limit]
 
 
-def evaluate(testset, mode, output):
+def evaluate(testset, mode, output=None):
     ranks = {}
     for line in testset.read_text(encoding="utf-8-sig").splitlines():
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
@@ -168,9 +169,20 @@ def evaluate(testset, mode, output):
     result = {"mode": mode, "model": str(MODEL_DIR), "testset": str(testset),
               "document": str(local_rag.DOCUMENT), "questions": len(ranks),
               "metrics": metrics, "ranks": ranks,
-              "hit_rule": "source line overlap", "rrf_pool": 20, "rrf_constant": 60}
+              "hit_rule": "source line overlap", "rrf_pool": 20, "rrf_constant": 60,
+              "rrf_weights": [1, 1], "created_at": timestamp(),
+              "chunking": {"size_chars": local_rag.CHUNK_SIZE,
+                           "overlap_chars": local_rag.CHUNK_OVERLAP},
+              "document_sha256": hashlib.sha256(local_rag.DOCUMENT.read_bytes()).hexdigest(),
+              "testset_sha256": hashlib.sha256(testset.read_bytes()).hexdigest(),
+              "model_id": MODEL_ID if mode != "bm25" else None,
+              "model_revision": MODEL_REVISION if mode != "bm25" else None}
+    if output is None:
+        output = result_path("eval", result)
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+    if result.get("organization"):
+        update_index(result["organization"]["output_root"])
     print("\n逐題結果：Hit 為 0/1；RR@10 為首次命中排名的倒數，前 10 名未命中記 0。")
     print(f"{'ID':<5} {'Rank':>4} {'Hit@1':>6} {'Hit@3':>6} {'Hit@5':>6} {'Hit@10':>7} {'RR@10':>7}")
     for question_id, rank in ranks.items():
@@ -200,16 +212,16 @@ def main():
     sub.add_argument("--output", type=Path)
     sub = commands.add_parser("rankings", help="一次比較三種方法，保存指標總表與每題候選全文（JSON/HTML/Markdown）")
     sub.add_argument("--testset", type=Path, default=local_rag.TESTSET)
-    sub.add_argument("--output-dir", type=Path, default=local_rag.PROJECT_ROOT / "outputs/rankings")
+    sub.add_argument("--output-dir", type=Path, default=OUTPUT_ROOT, help="結果根目錄；其下自動按變因分類")
     sub = commands.add_parser("fusion-experiment", help="只讀保存的排名，比較常數與權重；不載入模型")
     sub.add_argument("--rankings", type=Path, required=True)
-    sub.add_argument("--output-dir", type=Path, default=local_rag.PROJECT_ROOT / "outputs/experiments")
+    sub.add_argument("--output-dir", type=Path, default=OUTPUT_ROOT, help="結果根目錄；其下自動按變因分類")
     sub = commands.add_parser("chunk-experiment", help="建立獨立切塊索引並評估三種檢索；融合固定60、1:1")
     sub.add_argument("--size", type=int, required=True, help="每塊字元數")
     sub.add_argument("--overlap", type=int, required=True, help="相鄰片段重疊字元數")
     sub.add_argument("--baseline", type=Path, help="選用：原設定的排名JSON，供同份報告比較")
     sub.add_argument("--testset", type=Path, default=local_rag.TESTSET)
-    sub.add_argument("--output-dir", type=Path, default=local_rag.PROJECT_ROOT / "outputs/experiments/chunks")
+    sub.add_argument("--output-dir", type=Path, default=OUTPUT_ROOT, help="結果根目錄；其下自動按變因分類")
     args = parser.parse_args()
     MODEL_DIR = args.model_dir
     if args.command == "download":
@@ -221,9 +233,7 @@ def main():
     elif args.command == "index":
         index()
     elif args.command == "eval":
-        output = args.output or (local_rag.PROJECT_ROOT / "outputs/evaluations"
-                                 / f"bge_eval_{args.mode}_{args.testset.stem}.json")
-        evaluate(args.testset, args.mode, output)
+        evaluate(args.testset, args.mode, args.output)
     elif args.command == "rankings":
         from export_rankings import export_rankings
         export_rankings(args.testset, args.output_dir, sys.modules[__name__])

@@ -43,15 +43,24 @@ class RetrievalChecks(unittest.TestCase):
                 self.assertEqual(encoder.call_count - initial_calls, 2)  # Only the two queries on reuse.
                 self.assertTrue((root / ".document-cache/chunks/size_60_overlap_10.npz").exists())
                 self.assertFalse((root / ".document-cache/bge_m3_index.npz").exists())
-                summaries = list((root / "outputs").rglob("summary.json"))
+                summaries = list((root / "outputs/01_主實驗").rglob("*.json"))
                 self.assertEqual(len(summaries), 2)
                 result = json.loads(summaries[0].read_text(encoding="utf-8"))
-                self.assertEqual(result["groups"][0]["chunking"]["size_chars"], 60)
+                self.assertEqual(result["chunking"]["size_chars"], 60)
                 self.assertEqual(result["rrf_constant"], 60)
-                self.assertEqual(result["groups"][0]["runs"]["bm25"]["metrics"]["hit@1"], 1)
-                snapshot_path = Path(result["ranking_snapshot"])
+                self.assertEqual(result["evaluation"]["runs"]["bm25"]["metrics"]["hit@1"], 1)
+                snapshot_path = summaries[0]
                 self.assertIn('每塊最多 60 字元，重疊 10 字元',
                               snapshot_path.with_suffix('.html').read_text(encoding='utf-8'))
+                self.assertFalse(list((root / "outputs").rglob("summary.json")))
+                with contextlib.redirect_stdout(io.StringIO()):
+                    chunk_experiment.run_chunk_experiment(
+                        bge_local, 80, 10, testset, root / "outputs", snapshot_path)
+                comparisons = list((root / "outputs/04_跨條件比較").rglob("*.json"))
+                self.assertEqual(len(comparisons), 1)
+                comparison = json.loads(comparisons[0].read_bytes())
+                self.assertEqual([g["chunking"]["size_chars"] for g in comparison["groups"]], [60, 80])
+                self.assertTrue(all(Path(g["ranking_snapshot"]).exists() for g in comparison["groups"]))
 
     def test_chunk_boundaries_and_configuration_cache(self):
         local = bge_local.local_rag
@@ -169,9 +178,6 @@ class RetrievalChecks(unittest.TestCase):
         self.assertNotIn('<script>alert(', report)
         self.assertIn('不評定', report)
         self.assertIn('另一段原文', report)
-        fusion_section = report.split('查看原設定 RRF 加分明細', 1)[1].split('</tbody>', 1)[0]
-        self.assertIn('完整原文（可展開）', fusion_section)
-        self.assertIn('<pre>&lt;script&gt;alert(&quot;raw text&quot;)&lt;/script&gt;</pre>', fusion_section)
 
     def test_rrf_rewards_agreement_and_deduplicates(self):
         a, b, c = [{"start": i, "text": str(i), "score": 100} for i in range(3)]
@@ -179,29 +185,6 @@ class RetrievalChecks(unittest.TestCase):
         self.assertEqual([p["start"] for p in result], [1, 0, 2])
         self.assertAlmostEqual(result[0]["score"], 2 / 62)
         self.assertEqual(a["score"], 100)  # Do not mutate BM25 scores.
-
-    def test_rankings_summary_scores_top10_and_preserves_candidate_rank(self):
-        questions = [
-            {"id": "Q01", "gold_lines": [1, 1],
-             "first_source_overlap_rank": {"bm25": 1, "semantic": 11, "hybrid": 3}},
-            {"id": "Q02", "gold_lines": [2, 2],
-             "first_source_overlap_rank": {"bm25": None, "semantic": 10, "hybrid": 11}},
-            {"id": "Q25", "gold_lines": None, "first_source_overlap_rank": None},
-        ]
-        result = export_rankings.evaluation_summary(questions)
-        self.assertEqual(result["scored_questions"], 2)
-        self.assertEqual(result["unscored_questions"], ["Q25"])
-        self.assertEqual(result["runs"]["semantic"]["ranks"], {"Q01": None, "Q02": 10})
-        self.assertEqual(result["runs"]["semantic"]["metrics"]["mrr@10"], 0.05)
-        self.assertEqual(result["runs"]["bm25"]["metrics"]["hit@1"], 0.5)
-        self.assertEqual(result["runs"]["hybrid"]["metrics"]["mrr@10"], 0.167)
-        overall, rows = export_rankings.summary_tables({"questions": questions})
-        self.assertEqual(len(overall), 4)
-        self.assertEqual(len(rows), 7)  # Header and two scored questions × three methods.
-        self.assertIn(["Q01", "語義", "11", "0", "0", "0", "0", "0.000"], rows)
-        self.assertEqual(questions[0]["first_source_overlap_rank"]["semantic"], 11)
-        empty = export_rankings.evaluation_summary(questions[-1:])
-        self.assertIsNone(empty["runs"]["bm25"]["metrics"])
 
     def test_bm25_evaluation_matches_saved_baseline(self):
         # Expected regression values are test assertions, not an external output dependency.

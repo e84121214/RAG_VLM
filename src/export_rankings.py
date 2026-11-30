@@ -7,6 +7,8 @@ import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from result_paths import result_path, update_index
+
 
 def questions_from(testset):
     questions = []
@@ -116,12 +118,13 @@ def summary_tables(data):
 
 def render_summary(data):
     overall, details = summary_tables(data)
+    title = data.get("organization", {}).get("title", "三種檢索方法比較總表")
     def table(rows):
         return '\n'.join(['| ' + ' | '.join(rows[0]) + ' |',
                           '| ' + ' | '.join(['---'] * len(rows[0])) + ' |']
                          + ['| ' + ' | '.join(row) + ' |' for row in rows[1:]])
     scored = sum(q["gold_lines"] is not None for q in data["questions"])
-    return (f"# 三種檢索方法比較總表\n\n排名取得時間：{data['created_at']}\n\n"
+    return (f"# {title}\n\n排名取得時間：{data['created_at']}\n\n"
             f"題庫：`{data.get('testset', '未記錄')}`；可評分 {scored} 題，"
             f"未評分 {len(data['questions']) - scored} 題。\n\n"
             "## 整體指標\n\n" + table(overall) + "\n\n"
@@ -133,6 +136,7 @@ def render_summary(data):
 
 def render_report(data):
     esc = lambda value: html.escape(str(value), quote=True)
+    title = data.get("organization", {}).get("title", "逐題來源片段排行榜")
 
     def badge(overlap):
         if overlap is None:
@@ -193,7 +197,7 @@ def render_report(data):
     chunk_overlap = data["chunking"].get("overlap_chars", 500)
     return f'''<!doctype html><html lang="zh-Hant"><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>逐題來源片段排行榜</title><style>
+    <title>{esc(title)}</title><style>
     body{{font:16px/1.6 "Microsoft JhengHei",sans-serif;margin:24px;color:#183042;background:#f6f8fa}}
     main{{max-width:1800px;margin:auto}}h1{{font-size:26px}}h3{{margin:12px 0}}
     table{{border-collapse:collapse;width:100%;background:white;margin:12px 0 24px;font-size:14px}}
@@ -204,7 +208,7 @@ def render_report(data):
     .question>summary{{font-weight:bold;font-size:18px}}.scroll{{overflow-x:auto}}
     td:nth-child(2){{min-width:135px}}td:last-child{{overflow-wrap:anywhere}}
     a{{color:#075f9b}}.note{{background:#e8f0f6;padding:16px;border-radius:8px}}
-    </style><main><h1>逐題來源片段排行榜</h1>
+    </style><main><h1>{esc(title)}</h1>
     <p>排名取得時間：{esc(data['created_at'])}｜模型：BGE-M3｜片段數：{data['chunking']['count']}</p>
     <div class="note">每題保存兩種方法各前 20 名。片段編號對應同一份文本切塊，可跨方法比對。<br>
     每塊最多 {chunk_size:,} 字元，重疊 {chunk_overlap:,} 字元，步長 {chunk_size - chunk_overlap:,} 字元。按原文包含換行的字元位置切分。<br>
@@ -238,6 +242,8 @@ def save_reports(data, json_path):
     print(f"已保存原始排名與三種方法指標：{json_path.resolve()}")
     print(f"比較總表：{summary_path.resolve()}")
     print(f"逐題候選全文：{html_path.resolve()}")
+    if data.get("organization"):
+        update_index(data["organization"]["output_root"])
     return json_path
 
 
@@ -262,7 +268,5 @@ def export_rankings(testset, output_dir, engine):
         "pool_per_method": 20, "rrf_constant": 60, "rrf_weights": [1, 1],
         "hit_rule": "source line overlap", "questions": results,
     }
-    output_dir.mkdir(parents=True, exist_ok=True)
-    stamp = datetime.now(timezone(timedelta(hours=8))).strftime("%Y%m%d_%H%M%S_%f")
-    json_path = output_dir / f"rankings_{testset.stem}_{stamp}.json"
+    json_path = result_path("main", data, output_dir)
     return save_reports(data, json_path)

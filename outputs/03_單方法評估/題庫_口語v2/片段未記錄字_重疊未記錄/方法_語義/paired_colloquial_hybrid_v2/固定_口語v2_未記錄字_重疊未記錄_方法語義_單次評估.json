@@ -1,0 +1,58 @@
+{
+  "mode": "semantic",
+  "model": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\models\\bge-m3",
+  "testset": "data\\testsets\\rag_testset_colloquial_v2.md",
+  "document": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\data\\processed\\10005臺南市雨水下水道檢討規劃報告-38a259a6ddfa.md",
+  "questions": 24,
+  "metrics": {
+    "hit@1": 0.208,
+    "hit@3": 0.583,
+    "hit@5": 0.625,
+    "hit@10": 0.792,
+    "mrr@10": 0.412
+  },
+  "ranks": {
+    "Q01": null,
+    "Q02": 1,
+    "Q03": 5,
+    "Q04": 2,
+    "Q05": 1,
+    "Q06": 3,
+    "Q07": null,
+    "Q08": null,
+    "Q09": null,
+    "Q10": 9,
+    "Q11": 10,
+    "Q12": 2,
+    "Q13": 7,
+    "Q14": 6,
+    "Q15": 2,
+    "Q16": 1,
+    "Q17": null,
+    "Q18": 2,
+    "Q19": 1,
+    "Q20": 1,
+    "Q21": 2,
+    "Q22": 2,
+    "Q23": 3,
+    "Q24": 2
+  },
+  "hit_rule": "source line overlap",
+  "rrf_pool": 20,
+  "rrf_constant": 60,
+  "migration": {
+    "original_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\evaluations\\paired_colloquial_hybrid_v2.json",
+    "original_sha256": "e643c53f75846785ba15f0a37b94666d297d7516879205a622bad2eb36572ed8",
+    "note": "舊檔未記錄的條件保留未記錄；模式以 JSON 內容為準"
+  },
+  "organization": {
+    "category": "eval",
+    "title": "固定_口語v2_未記錄字_重疊未記錄_方法語義_單次評估",
+    "variable": "單一條件紀錄，未在檔案內比較變因",
+    "fixed": {
+      "testset": "口語v2",
+      "chunking": {}
+    },
+    "output_root": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs"
+  }
+}

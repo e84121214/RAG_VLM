@@ -7,6 +7,7 @@ from datetime import datetime, timedelta, timezone
 
 from export_rankings import export_rankings
 from fusion_experiment import first_hit, metrics
+from result_paths import CATEGORIES, timestamp, testset_label, update_index
 
 
 def configure(engine, size, overlap):
@@ -99,9 +100,7 @@ def run_chunk_experiment(engine, size, overlap, testset, output_dir, baseline_fi
         print(f"沿用已驗證的索引：{engine.INDEX_FILE}", flush=True)
     else:
         engine.index()
-    stamp = datetime.now(timezone(timedelta(hours=8))).strftime("%Y%m%d_%H%M%S_%f")
-    run_dir = output_dir / f"size_{size}_overlap_{overlap}" / stamp
-    ranking_file = export_rankings(testset, run_dir, engine)
+    ranking_file = export_rankings(testset, output_dir, engine)
     snapshot = json.loads(ranking_file.read_bytes())
     groups = []
     if baseline is not None:
@@ -120,11 +119,23 @@ def run_chunk_experiment(engine, size, overlap, testset, output_dir, baseline_fi
               "document_sha256": document_hash, "testset_sha256": testset_hash,
               "rrf_constant": 60, "rrf_weights": [1, 1], "pool_per_method": 20,
               "cutoff": 10, "hit_rule": "source line overlap"}
-    summary_file = run_dir / "summary.json"
-    summary_file.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
-    summary_file.with_suffix(".html").write_text(render_report(result), encoding="utf-8")
+    if baseline is not None:
+        # A cross-chunk comparison is distinct from the per-condition full report.
+        before = baseline["chunking"]
+        title = (f"固定_{testset_label(testset)}_比較chunking_"
+                 f"{before['size_chars']}字重疊{before['overlap_chars']}_與_{size}字重疊{overlap}")
+        folder = output_dir / CATEGORIES["comparison"] / timestamp()
+        folder.mkdir(parents=True, exist_ok=False)
+        result["testset"] = str(testset)
+        result["organization"] = {"category": "comparison", "title": title,
+                                  "variable": "chunking 設定；三種方法分別對照"}
+        summary_file = folder / f"{title}.json"
+        summary_file.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+        summary_file.with_suffix(".html").write_text(render_report(result), encoding="utf-8")
+        print(f"跨條件比較：{summary_file.with_suffix('.html').resolve()}")
+        update_index(output_dir)
     for group in groups:
         for mode, run in group["runs"].items():
             print(f"{group['label']} {mode}: {json.dumps(run['metrics'])}")
-    print(f"比較報告：{summary_file.with_suffix('.html').resolve()}")
     print(f"完整排名：{ranking_file.resolve()}")
+    return ranking_file

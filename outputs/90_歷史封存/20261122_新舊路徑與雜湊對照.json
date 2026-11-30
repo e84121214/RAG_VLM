@@ -1,0 +1,386 @@
+{
+  "archive": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\90_歷史封存\\20261122_重分類前完整原檔.zip",
+  "archive_sha256": "3ae443b84223f2364430845ea4bf9421e4977c67cb453115396e63008348273e",
+  "original_file_count": 63,
+  "main_run_count": 8,
+  "files": [
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\chunking_review_20261115\\comparison_1500_vs_3000.json",
+      "sha256": "000554d3e41db34f6a1e18d58989251386f2003eebc2cba8a00514c150d96309",
+      "archive_entry": "analysis/chunking_review_20261115/comparison_1500_vs_3000.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\04_跨條件比較\\固定RRF60與1比1_比較題庫_chunking_檢索方法\\固定RRF60與1比1_比較三份題庫與兩組chunking.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\chunking_review_20261115\\comparison_1500_vs_3000.md",
+      "sha256": "030668b3c89127c2eb9a38cf4bf8cf781e264b6e6520aba4e13ceca8f58295da",
+      "archive_entry": "analysis/chunking_review_20261115/comparison_1500_vs_3000.md",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\04_跨條件比較\\固定RRF60與1比1_比較題庫_chunking_檢索方法\\固定RRF60與1比1_比較三份題庫與兩組chunking.md"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\chunking_review_20261115\\Q06_Q23_diagnostics.json",
+      "sha256": "f4868ec7d84dd24f95a066e2533c7c34b804d166a5862c30226bbfae57482e9b",
+      "archive_entry": "analysis/chunking_review_20261115/Q06_Q23_diagnostics.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\05_案例分析\\題庫_口語v2\\固定口語v2_比較3000與1500\\固定口語v2_比較3000與1500_Q06與Q23_數值明細.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\chunking_review_20261115\\Q06_Q23_explanation.md",
+      "sha256": "181e928447e281f2d6db5489e200eb5844e20b8c78df0bbdee5b6d78c6092f91",
+      "archive_entry": "analysis/chunking_review_20261115/Q06_Q23_explanation.md",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\05_案例分析\\題庫_口語v2\\固定口語v2_比較3000與1500\\固定口語v2_比較3000與1500_Q06與Q23_案例說明.md"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\colloquial_review_20261114_140026\\manual_review\\page116-116.png",
+      "sha256": "b146d4044883df27b9e564c8a8254f632018c5e6ca21716b2f7d744791f47e18",
+      "archive_entry": "analysis/colloquial_review_20261114_140026/manual_review/page116-116.png",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\05_案例分析\\題庫_口語v2\\固定口語v2_3000字_重疊500\\固定口語v2_3000字_page116-116.png"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\colloquial_review_20261114_140026\\manual_review\\page117-117.png",
+      "sha256": "962c5c4c99762dc5a5d6e540e8e6f7bc646d9dfc0ce05ee8f6b9f07916c891ab",
+      "archive_entry": "analysis/colloquial_review_20261114_140026/manual_review/page117-117.png",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\05_案例分析\\題庫_口語v2\\固定口語v2_3000字_重疊500\\固定口語v2_3000字_page117-117.png"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\colloquial_review_20261114_140026\\manual_review\\page329-329.png",
+      "sha256": "462320d64c66a99ade208925bfda1237df2986e562242561fd291d4f40fceb10",
+      "archive_entry": "analysis/colloquial_review_20261114_140026/manual_review/page329-329.png",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\05_案例分析\\題庫_口語v2\\固定口語v2_3000字_重疊500\\固定口語v2_3000字_page329-329.png"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\colloquial_review_20261114_140026\\manual_review\\page94-094.png",
+      "sha256": "c6a504c3f38ad817e60bb9e5af2a96c505f46797443e44019c95a95aee355695",
+      "archive_entry": "analysis/colloquial_review_20261114_140026/manual_review/page94-094.png",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\05_案例分析\\題庫_口語v2\\固定口語v2_3000字_重疊500\\固定口語v2_3000字_page94-094.png"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\colloquial_review_20261114_140026\\manual_review\\page99-099.png",
+      "sha256": "76cfeef714d5919b431f8027ca65abe9885018ea8d5ae78d9c5d10cfa57d779f",
+      "archive_entry": "analysis/colloquial_review_20261114_140026/manual_review/page99-099.png",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\05_案例分析\\題庫_口語v2\\固定口語v2_3000字_重疊500\\固定口語v2_3000字_page99-099.png"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\colloquial_review_20261114_140026\\manual_review\\Q06_bm25_score_breakdown.json",
+      "sha256": "381d5d98a7e14249565d8ff8e07b121cf050bb81b3000f9e0fdc5cf8d2f1a393",
+      "archive_entry": "analysis/colloquial_review_20261114_140026/manual_review/Q06_bm25_score_breakdown.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\05_案例分析\\題庫_口語v2\\固定口語v2_3000字_重疊500\\固定口語v2_3000字_分析Q06_BM25詞項加分.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\colloquial_review_20261114_140026\\manual_review\\Q06_bm25_score_breakdown.md",
+      "sha256": "ceca2f4054692197430307c6de918d443bc8106a18b470421d62fe5604e456c4",
+      "archive_entry": "analysis/colloquial_review_20261114_140026/manual_review/Q06_bm25_score_breakdown.md",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\05_案例分析\\題庫_口語v2\\固定口語v2_3000字_重疊500\\固定口語v2_3000字_分析Q06_BM25詞項加分.md"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\colloquial_review_20261114_140026\\manual_review\\Q06_Q23_Q17_review.md",
+      "sha256": "ee88370d184161424987502ad75f0408168ef973c266b45d4c16ddde6d3a3711",
+      "archive_entry": "analysis/colloquial_review_20261114_140026/manual_review/Q06_Q23_Q17_review.md",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\05_案例分析\\題庫_口語v2\\固定口語v2_3000字_重疊500\\固定口語v2_3000字_案例閱讀順序_Q06_Q23_Q17.md"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\colloquial_review_20261114_140026\\manual_review\\Q06_Q23_Q17_RRF_fulltext.html",
+      "sha256": "d0466b4728b9d15997f80841e8a241a9e6723a5f1d3f2ba71b577878f0186f88",
+      "archive_entry": "analysis/colloquial_review_20261114_140026/manual_review/Q06_Q23_Q17_RRF_fulltext.html",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\05_案例分析\\題庫_口語v2\\固定口語v2_3000字_重疊500\\固定口語v2_3000字_比較Q06_Q23_Q17混合排名全文.html"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\colloquial_review_20261114_140026\\manual_review\\Q06_Q23_Q17_RRF_fulltext.md",
+      "sha256": "17b306a52b7fbf184dd90bff90dcfa36ea104668965d2e67ee4b287e76f7a947",
+      "archive_entry": "analysis/colloquial_review_20261114_140026/manual_review/Q06_Q23_Q17_RRF_fulltext.md",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\05_案例分析\\題庫_口語v2\\固定口語v2_3000字_重疊500\\固定口語v2_3000字_比較Q06_Q23_Q17混合排名全文.md"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\colloquial_review_20261114_140026\\progress_20261114_with_todos.md",
+      "sha256": "f94205ccfabbba49662f18a282edf76dfb4d9e6dd8e9f724dd1ad2696dee71de",
+      "archive_entry": "analysis/colloquial_review_20261114_140026/progress_20261114_with_todos.md",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\04_跨條件比較\\進度整理\\20261114_進度統整與待辦.md"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\colloquial_review_20261114_140026\\reports\\rankings_rag_testset_colloquial_v2_20261114_143528_475610.html",
+      "sha256": "17779179d1fa0ebcd9c611f3d34b13160368344795803df89d58f7165990499d",
+      "archive_entry": "analysis/colloquial_review_20261114_140026/reports/rankings_rag_testset_colloquial_v2_20261114_143528_475610.html",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v2\\片段3000字_重疊500\\20261114140043532797\\固定_口語v2_3000字_重疊500_RRF60與1比1_比較檢索方法.html"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\colloquial_review_20261114_140026\\reports\\rankings_rag_testset_colloquial_v2_20261114_143528_475610.json",
+      "sha256": "4dcb3e6c7cf70dbfc316b4dce1fc0fdc3c6506d00cbe585a0bf9411f418f5514",
+      "archive_entry": "analysis/colloquial_review_20261114_140026/reports/rankings_rag_testset_colloquial_v2_20261114_143528_475610.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v2\\片段3000字_重疊500\\20261114140043532797\\固定_口語v2_3000字_重疊500_RRF60與1比1_比較檢索方法.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\colloquial_review_20261114_140026\\reports\\rankings_rag_testset_colloquial_v2_20261114_143528_475610.md",
+      "sha256": "71ade7e8053d0170b37359dee546e2fbe8191d796b53898d345cc626cb1ebe73",
+      "archive_entry": "analysis/colloquial_review_20261114_140026/reports/rankings_rag_testset_colloquial_v2_20261114_143528_475610.md",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v2\\片段3000字_重疊500\\20261114140043532797\\固定_口語v2_3000字_重疊500_RRF60與1比1_比較檢索方法.md"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\colloquial_review_20261114_140026\\summary.json",
+      "sha256": "e39d979878842bc6494fbe1b38b93cfb621efabde9f3189f564e8cc6401901a7",
+      "archive_entry": "analysis/colloquial_review_20261114_140026/summary.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\04_跨條件比較\\固定3000字_重疊500_比較題庫與檢索方法\\固定3000字_重疊500_比較三份題庫與三種方法.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\colloquial_review_20261114_140026\\v1\\rankings_20261114_140042_896839.html",
+      "sha256": "4a32a878987f4090c03549f1f57822c2e408aac7b23a68cb8f62fe3781735fa1",
+      "archive_entry": "analysis/colloquial_review_20261114_140026/v1/rankings_20261114_140042_896839.html",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v1\\片段3000字_重疊500\\20261114140042881269\\固定_口語v1_3000字_重疊500_RRF60與1比1_比較檢索方法.html"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\colloquial_review_20261114_140026\\v1\\rankings_20261114_140042_896839.json",
+      "sha256": "4c7b1f7123bb5f1deddf05904f429c2e9527094f4f2e170f33d86b1054716663",
+      "archive_entry": "analysis/colloquial_review_20261114_140026/v1/rankings_20261114_140042_896839.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v1\\片段3000字_重疊500\\20261114140042881269\\固定_口語v1_3000字_重疊500_RRF60與1比1_比較檢索方法.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\colloquial_review_20261114_140026\\v2\\rankings_20261114_140043_547244.html",
+      "sha256": "2a9bc00ed4785a3b68a8755a32bdc7bd26a1224bfddde9956420251f38009562",
+      "archive_entry": "analysis/colloquial_review_20261114_140026/v2/rankings_20261114_140043_547244.html",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v2\\片段3000字_重疊500\\20261114140043532797\\固定_口語v2_3000字_重疊500_RRF60與1比1_比較檢索方法.html"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\analysis\\colloquial_review_20261114_140026\\v2\\rankings_20261114_140043_547244.json",
+      "sha256": "5d88c7c361033817c37658b47bac5fe8150e3d6a93474828f23c2b4dd91df7db",
+      "archive_entry": "analysis/colloquial_review_20261114_140026/v2/rankings_20261114_140043_547244.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v2\\片段3000字_重疊500\\20261114140043532797\\固定_口語v2_3000字_重疊500_RRF60與1比1_比較檢索方法.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\evaluations\\bge_eval_hybrid_rag_testset_v1.json",
+      "sha256": "5a958e7cff87f56c8404f86f0e0eac378c0a5bf59e84d078e14278466d0665f8",
+      "archive_entry": "evaluations/bge_eval_hybrid_rag_testset_v1.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\03_單方法評估\\題庫_原始v1\\片段未記錄字_重疊未記錄\\方法_混合\\bge_eval_hybrid_rag_testset_v1\\固定_原始v1_未記錄字_重疊未記錄_方法混合_單次評估.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\evaluations\\bge_eval_semantic_rag_testset_v1.json",
+      "sha256": "e9d407eeee87ebf24d272085cd8dfb3cd616c4e091add850b735786451300112",
+      "archive_entry": "evaluations/bge_eval_semantic_rag_testset_v1.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\03_單方法評估\\題庫_原始v1\\片段未記錄字_重疊未記錄\\方法_語義\\bge_eval_semantic_rag_testset_v1\\固定_原始v1_未記錄字_重疊未記錄_方法語義_單次評估.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\evaluations\\hybrid_20261114.json",
+      "sha256": "f932e429bd44e0b114ed492b7924f4339c581891bb54267474e1dd2f6de1f936",
+      "archive_entry": "evaluations/hybrid_20261114.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\03_單方法評估\\題庫_原始v1\\片段未記錄字_重疊未記錄\\方法_混合\\hybrid_20261114\\固定_原始v1_未記錄字_重疊未記錄_方法混合_單次評估.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\evaluations\\paired_colloquial_hybrid_v1.json",
+      "sha256": "2eecc2b7ec82c44f6ad68a1dd8ff2a75e6e36204edd4bea4da00528ba196a258",
+      "archive_entry": "evaluations/paired_colloquial_hybrid_v1.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\03_單方法評估\\題庫_口語v1\\片段未記錄字_重疊未記錄\\方法_語義\\paired_colloquial_hybrid_v1\\固定_口語v1_未記錄字_重疊未記錄_方法語義_單次評估.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\evaluations\\paired_colloquial_hybrid_v2.json",
+      "sha256": "e643c53f75846785ba15f0a37b94666d297d7516879205a622bad2eb36572ed8",
+      "archive_entry": "evaluations/paired_colloquial_hybrid_v2.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\03_單方法評估\\題庫_口語v2\\片段未記錄字_重疊未記錄\\方法_語義\\paired_colloquial_hybrid_v2\\固定_口語v2_未記錄字_重疊未記錄_方法語義_單次評估.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\evaluations\\paired_original_hybrid_v1.json",
+      "sha256": "d2500e215d9f186810136a765788194bb072ae01f61fcff745cbac26f9007718",
+      "archive_entry": "evaluations/paired_original_hybrid_v1.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\03_單方法評估\\題庫_原始v1\\片段未記錄字_重疊未記錄\\方法_混合\\paired_original_hybrid_v1\\固定_原始v1_未記錄字_重疊未記錄_方法混合_單次評估.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\evaluations\\retrieval_eval.json",
+      "sha256": "1507d579a7740bf52018dc8178255d0345f703181b9c1cd1640dabd5743591e7",
+      "archive_entry": "evaluations/retrieval_eval.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\03_單方法評估\\題庫_未記錄\\片段未記錄字_重疊未記錄\\方法_未記錄\\retrieval_eval\\固定_未記錄_未記錄字_重疊未記錄_方法未記錄_單次評估.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_1500_overlap_250\\20261108_155104_625494\\rankings_20261108_155109_844573.html",
+      "sha256": "74994635f24b058a5864eb5550329c496f7636982a7d5f1a9dfc278e38f86df4",
+      "archive_entry": "experiments/chunks/size_1500_overlap_250/20261108_155104_625494/rankings_20261108_155109_844573.html",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_原始v1\\片段1500字_重疊250\\20261108155109807891\\固定_原始v1_1500字_重疊250_RRF60與1比1_比較檢索方法.html"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_1500_overlap_250\\20261108_155104_625494\\rankings_20261108_155109_844573.json",
+      "sha256": "71e766a353c0fd4e9354d5f08e8b97412094d406f282b01a8b161153d2e60a48",
+      "archive_entry": "experiments/chunks/size_1500_overlap_250/20261108_155104_625494/rankings_20261108_155109_844573.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_原始v1\\片段1500字_重疊250\\20261108155109807891\\固定_原始v1_1500字_重疊250_RRF60與1比1_比較檢索方法.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_1500_overlap_250\\20261108_155104_625494\\summary.html",
+      "sha256": "ea778b934b5761b1e81bf3044ad32cbfe328910fcceb2d22f9d2c1883b40bf98",
+      "archive_entry": "experiments/chunks/size_1500_overlap_250/20261108_155104_625494/summary.html",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\04_跨條件比較\\固定原始v1_比較chunking與檢索方法\\20261108_155104_625494\\固定原始v1_比較chunking與三種檢索方法.html"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_1500_overlap_250\\20261108_155104_625494\\summary.json",
+      "sha256": "04eed6cfc9dba7a6e5c8eeaff3f04ae4c975115dd70ac1fd50ecf03ef0c4666c",
+      "archive_entry": "experiments/chunks/size_1500_overlap_250/20261108_155104_625494/summary.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\04_跨條件比較\\固定原始v1_比較chunking與檢索方法\\20261108_155104_625494\\固定原始v1_比較chunking與三種檢索方法.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_1500_overlap_250\\20261115_160049_791741\\rankings_rag_testset_v1_20261115_160050_756912.html",
+      "sha256": "85cf018cf1c5f6e0e4ac0ade401733620d476492130dd1290e96fa1a32cd33e4",
+      "archive_entry": "experiments/chunks/size_1500_overlap_250/20261115_160049_791741/rankings_rag_testset_v1_20261115_160050_756912.html",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_原始v1\\片段1500字_重疊250\\20261115160050745353\\固定_原始v1_1500字_重疊250_RRF60與1比1_比較檢索方法.html"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_1500_overlap_250\\20261115_160049_791741\\rankings_rag_testset_v1_20261115_160050_756912.json",
+      "sha256": "90d36fb887ef8d0e8d79d1c4688030b35a2c135aa71703410b27e31096d1c11f",
+      "archive_entry": "experiments/chunks/size_1500_overlap_250/20261115_160049_791741/rankings_rag_testset_v1_20261115_160050_756912.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_原始v1\\片段1500字_重疊250\\20261115160050745353\\固定_原始v1_1500字_重疊250_RRF60與1比1_比較檢索方法.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_1500_overlap_250\\20261115_160049_791741\\rankings_rag_testset_v1_20261115_160050_756912.md",
+      "sha256": "a7362fd9574cd35ebd893fc41e05653423fdbd11ef77a5e607d12d8c81a345c9",
+      "archive_entry": "experiments/chunks/size_1500_overlap_250/20261115_160049_791741/rankings_rag_testset_v1_20261115_160050_756912.md",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_原始v1\\片段1500字_重疊250\\20261115160050745353\\固定_原始v1_1500字_重疊250_RRF60與1比1_比較檢索方法.md"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_1500_overlap_250\\20261115_160049_791741\\summary.html",
+      "sha256": "b043b56a0cabf83c3857c2feb7bce5fec42c946773b5c0248aa66cd6ee879793",
+      "archive_entry": "experiments/chunks/size_1500_overlap_250/20261115_160049_791741/summary.html",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_原始v1\\片段1500字_重疊250\\20261115160050745353\\固定_原始v1_1500字_重疊250_RRF60與1比1_比較檢索方法.html"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_1500_overlap_250\\20261115_160049_791741\\summary.json",
+      "sha256": "c9fd390bccef49bf0c4b36a18026603bf7ca5c5b34dc2da1928e55196015abc8",
+      "archive_entry": "experiments/chunks/size_1500_overlap_250/20261115_160049_791741/summary.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_原始v1\\片段1500字_重疊250\\20261115160050745353\\固定_原始v1_1500字_重疊250_RRF60與1比1_比較檢索方法.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_1500_overlap_250\\20261115_160622_707405\\rankings_rag_testset_colloquial_v1_20261115_160630_986399.html",
+      "sha256": "0f4784b026d9766f02449cd43eba0e0bbcb11c77a74d80f991636fea9b1584f9",
+      "archive_entry": "experiments/chunks/size_1500_overlap_250/20261115_160622_707405/rankings_rag_testset_colloquial_v1_20261115_160630_986399.html",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v1\\片段1500字_重疊250\\20261115160630975099\\固定_口語v1_1500字_重疊250_RRF60與1比1_比較檢索方法.html"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_1500_overlap_250\\20261115_160622_707405\\rankings_rag_testset_colloquial_v1_20261115_160630_986399.json",
+      "sha256": "66096183e5c3b5e4985ae564f7d461f818ce28c6030c1b6fc379ff0976aae615",
+      "archive_entry": "experiments/chunks/size_1500_overlap_250/20261115_160622_707405/rankings_rag_testset_colloquial_v1_20261115_160630_986399.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v1\\片段1500字_重疊250\\20261115160630975099\\固定_口語v1_1500字_重疊250_RRF60與1比1_比較檢索方法.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_1500_overlap_250\\20261115_160622_707405\\rankings_rag_testset_colloquial_v1_20261115_160630_986399.md",
+      "sha256": "2bcc95af5324f8046ed5f9ce6fc45f64f3603826cb7102cdb899cfb5be8335aa",
+      "archive_entry": "experiments/chunks/size_1500_overlap_250/20261115_160622_707405/rankings_rag_testset_colloquial_v1_20261115_160630_986399.md",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v1\\片段1500字_重疊250\\20261115160630975099\\固定_口語v1_1500字_重疊250_RRF60與1比1_比較檢索方法.md"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_1500_overlap_250\\20261115_160622_707405\\summary.html",
+      "sha256": "fcfc2a44cd1decc20d19c46f6d3186625b0a0bbb86e6cccb447299df927179e4",
+      "archive_entry": "experiments/chunks/size_1500_overlap_250/20261115_160622_707405/summary.html",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v1\\片段1500字_重疊250\\20261115160630975099\\固定_口語v1_1500字_重疊250_RRF60與1比1_比較檢索方法.html"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_1500_overlap_250\\20261115_160622_707405\\summary.json",
+      "sha256": "d3e1198e62719e935e84038558dc2719b0f225a982bf2759c9cc70a9c480a453",
+      "archive_entry": "experiments/chunks/size_1500_overlap_250/20261115_160622_707405/summary.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v1\\片段1500字_重疊250\\20261115160630975099\\固定_口語v1_1500字_重疊250_RRF60與1比1_比較檢索方法.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_1500_overlap_250\\20261115_160743_222470\\rankings_rag_testset_colloquial_v2_20261115_160751_506610.html",
+      "sha256": "c8f9dca0f8789ff854370465f40516e34306e7922f7d63c5d0fab31241b726f3",
+      "archive_entry": "experiments/chunks/size_1500_overlap_250/20261115_160743_222470/rankings_rag_testset_colloquial_v2_20261115_160751_506610.html",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v2\\片段1500字_重疊250\\20261115160751495202\\固定_口語v2_1500字_重疊250_RRF60與1比1_比較檢索方法.html"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_1500_overlap_250\\20261115_160743_222470\\rankings_rag_testset_colloquial_v2_20261115_160751_506610.json",
+      "sha256": "1ea50e761a225e5d6d99d2e5a0de0a732c1197b83ee91eb7955c6f2c3750dd58",
+      "archive_entry": "experiments/chunks/size_1500_overlap_250/20261115_160743_222470/rankings_rag_testset_colloquial_v2_20261115_160751_506610.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v2\\片段1500字_重疊250\\20261115160751495202\\固定_口語v2_1500字_重疊250_RRF60與1比1_比較檢索方法.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_1500_overlap_250\\20261115_160743_222470\\rankings_rag_testset_colloquial_v2_20261115_160751_506610.md",
+      "sha256": "85d5c013606203d04477640bdd7b185755e112b9bc681c4e77b0114890b84f8a",
+      "archive_entry": "experiments/chunks/size_1500_overlap_250/20261115_160743_222470/rankings_rag_testset_colloquial_v2_20261115_160751_506610.md",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v2\\片段1500字_重疊250\\20261115160751495202\\固定_口語v2_1500字_重疊250_RRF60與1比1_比較檢索方法.md"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_1500_overlap_250\\20261115_160743_222470\\summary.html",
+      "sha256": "a743573b1d164b15f3eb21441356be70bb9a2cdb0b4a56ddde2d7e2166560e49",
+      "archive_entry": "experiments/chunks/size_1500_overlap_250/20261115_160743_222470/summary.html",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v2\\片段1500字_重疊250\\20261115160751495202\\固定_口語v2_1500字_重疊250_RRF60與1比1_比較檢索方法.html"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_1500_overlap_250\\20261115_160743_222470\\summary.json",
+      "sha256": "75973a327da0ec5be90279317907a01c7b6690058876f60f87ef7e9424200dea",
+      "archive_entry": "experiments/chunks/size_1500_overlap_250/20261115_160743_222470/summary.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v2\\片段1500字_重疊250\\20261115160751495202\\固定_口語v2_1500字_重疊250_RRF60與1比1_比較檢索方法.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_750_overlap_125\\20261108_155341_220878\\rankings_20261108_155342_380738.html",
+      "sha256": "b7aa76cd32982c53422d091787935eaf3ce917db61ebd147dcfeca8bbf9502d5",
+      "archive_entry": "experiments/chunks/size_750_overlap_125/20261108_155341_220878/rankings_20261108_155342_380738.html",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_原始v1\\片段750字_重疊125\\20261108155342370646\\固定_原始v1_750字_重疊125_RRF60與1比1_比較檢索方法.html"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_750_overlap_125\\20261108_155341_220878\\rankings_20261108_155342_380738.json",
+      "sha256": "981dbfb16f8f54bf11b0965baf1736763306ad7a050a9f8e7b17bbec0f22c400",
+      "archive_entry": "experiments/chunks/size_750_overlap_125/20261108_155341_220878/rankings_20261108_155342_380738.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_原始v1\\片段750字_重疊125\\20261108155342370646\\固定_原始v1_750字_重疊125_RRF60與1比1_比較檢索方法.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_750_overlap_125\\20261108_155341_220878\\summary.html",
+      "sha256": "e7cacf63962989e9f2192dc4ee5cd98d0e6fb52083e0bb87f03817ff591fbb93",
+      "archive_entry": "experiments/chunks/size_750_overlap_125/20261108_155341_220878/summary.html",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\04_跨條件比較\\固定原始v1_比較chunking與檢索方法\\20261108_155341_220878\\固定原始v1_比較chunking與三種檢索方法.html"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\chunks\\size_750_overlap_125\\20261108_155341_220878\\summary.json",
+      "sha256": "e525fe5a2a2332345a0023bf9c76313662ff03f6414e684b415f6c50e460adf7",
+      "archive_entry": "experiments/chunks/size_750_overlap_125/20261108_155341_220878/summary.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\04_跨條件比較\\固定原始v1_比較chunking與檢索方法\\20261108_155341_220878\\固定原始v1_比較chunking與三種檢索方法.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\fusion_20261108_152714_146848.html",
+      "sha256": "507f2ea60911d1c5495b378c2c52f7b39122d72ed73caa6d4973a2054ab95806",
+      "archive_entry": "experiments/fusion_20261108_152714_146848.html",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\02_RRF調參\\題庫_原始v1\\片段3000字_重疊500\\20261108152714138833\\固定_原始v1_3000字_重疊500_每路20名_比較RRF常數與權重.html"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\fusion_20261108_152714_146848.json",
+      "sha256": "d4a7d367eb4aeee048e694cb5d5b189477b0892d318212cd13d7997d96078b2c",
+      "archive_entry": "experiments/fusion_20261108_152714_146848.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\02_RRF調參\\題庫_原始v1\\片段3000字_重疊500\\20261108152714138833\\固定_原始v1_3000字_重疊500_每路20名_比較RRF常數與權重.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\fusion_20261108_153644_674263.html",
+      "sha256": "8acc5ef753d24824706551e1f0473adad620c4e9d5b4a17456208ad89521dbed",
+      "archive_entry": "experiments/fusion_20261108_153644_674263.html",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\02_RRF調參\\題庫_原始v1\\片段3000字_重疊500\\20261108153644669232\\固定_原始v1_3000字_重疊500_每路20名_比較RRF常數與權重.html"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\experiments\\fusion_20261108_153644_674263.json",
+      "sha256": "294c259934c7a6b09d1f5f8e11081e1e96965e46f10b5ee2ec73136a4e566343",
+      "archive_entry": "experiments/fusion_20261108_153644_674263.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\02_RRF調參\\題庫_原始v1\\片段3000字_重疊500\\20261108153644669232\\固定_原始v1_3000字_重疊500_每路20名_比較RRF常數與權重.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\rankings\\rankings_20261108_120506_648132.html",
+      "sha256": "9bfa0b5376723c75ff98e6c8a611278fe4c1b71b5a4ecf34df3335be3fb23aeb",
+      "archive_entry": "rankings/rankings_20261108_120506_648132.html",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_原始v1\\片段3000字_重疊500\\20261108120506599045\\固定_原始v1_3000字_重疊500_RRF60與1比1_比較檢索方法.html"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\rankings\\rankings_20261108_120506_648132.json",
+      "sha256": "9a7d08b1bc07c4c1e14a3c343666916e8cabcf8ff0116cc5d2111919880843f5",
+      "archive_entry": "rankings/rankings_20261108_120506_648132.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_原始v1\\片段3000字_重疊500\\20261108120506599045\\固定_原始v1_3000字_重疊500_RRF60與1比1_比較檢索方法.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\rankings\\rankings_rag_testset_colloquial_v2_20261114_144723_357547.html",
+      "sha256": "4408f5636151cdb16c4bb505a5c3376e0539eb40713eba79694bedfa9d731bcd",
+      "archive_entry": "rankings/rankings_rag_testset_colloquial_v2_20261114_144723_357547.html",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v2\\片段3000字_重疊500\\20261114140043532797\\固定_口語v2_3000字_重疊500_RRF60與1比1_比較檢索方法.html"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\rankings\\rankings_rag_testset_colloquial_v2_20261114_144723_357547.json",
+      "sha256": "2b46a72f2b7163ae64160495c47a867a0d8c16931980a575497d8fd53b554d2a",
+      "archive_entry": "rankings/rankings_rag_testset_colloquial_v2_20261114_144723_357547.json",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v2\\片段3000字_重疊500\\20261114140043532797\\固定_口語v2_3000字_重疊500_RRF60與1比1_比較檢索方法.json"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\rankings\\rankings_rag_testset_colloquial_v2_20261114_144723_357547.md",
+      "sha256": "a2120e3013feaffc75981dc1fadbc096f4646d487111c4a3eaada13401cfd074",
+      "archive_entry": "rankings/rankings_rag_testset_colloquial_v2_20261114_144723_357547.md",
+      "new_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\01_主實驗\\題庫_口語v2\\片段3000字_重疊500\\20261114140043532797\\固定_口語v2_3000字_重疊500_RRF60與1比1_比較檢索方法.md"
+    },
+    {
+      "old_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\colloquial_review_console.log",
+      "sha256": "a086c3b0dc19ece8549b09a8af8d09584e4ef4b699b07084b1dddbdd3fdfabd9",
+      "archive_entry": "colloquial_review_console.log",
+      "new_path": null
+    }
+  ]
+}

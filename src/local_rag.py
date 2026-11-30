@@ -12,6 +12,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+from result_paths import result_path, timestamp, update_index
+
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
@@ -144,12 +146,17 @@ def evaluate() -> None:
         sum(1 / rank for rank in ranks.values() if rank is not None) / len(ranks),
         3,
     )
-    result = {"questions": len(ranks), "metrics": metrics, "ranks": ranks}
-    EVAL_FILE.parent.mkdir(parents=True, exist_ok=True)
-    EVAL_FILE.write_text(
+    result = {"questions": len(ranks), "metrics": metrics, "ranks": ranks,
+              "mode": "bm25", "testset": str(TESTSET), "document": str(DOCUMENT),
+              "created_at": timestamp(), "hit_rule": "source line overlap",
+              "chunking": {"size_chars": CHUNK_SIZE, "overlap_chars": CHUNK_OVERLAP}}
+    output = result_path("eval", result)
+    output.write_text(
         json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     print(json.dumps(metrics, ensure_ascii=False, indent=2))
+    update_index()
+    print(f"已保存：{output.resolve()}")
 
 
 def main() -> None:

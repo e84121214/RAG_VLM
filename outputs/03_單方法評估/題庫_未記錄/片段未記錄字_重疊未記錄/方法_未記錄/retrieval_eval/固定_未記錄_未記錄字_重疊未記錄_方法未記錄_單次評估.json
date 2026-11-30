@@ -1,0 +1,51 @@
+{
+  "questions": 24,
+  "metrics": {
+    "hit@1": 0.833,
+    "hit@3": 0.917,
+    "hit@5": 0.958,
+    "hit@10": 1.0,
+    "mrr@10": 0.883
+  },
+  "ranks": {
+    "Q01": 9,
+    "Q02": 1,
+    "Q03": 1,
+    "Q04": 1,
+    "Q05": 1,
+    "Q06": 1,
+    "Q07": 4,
+    "Q08": 1,
+    "Q09": 1,
+    "Q10": 1,
+    "Q11": 3,
+    "Q12": 1,
+    "Q13": 1,
+    "Q14": 1,
+    "Q15": 1,
+    "Q16": 1,
+    "Q17": 1,
+    "Q18": 1,
+    "Q19": 1,
+    "Q20": 1,
+    "Q21": 2,
+    "Q22": 1,
+    "Q23": 1,
+    "Q24": 1
+  },
+  "migration": {
+    "original_path": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs\\evaluations\\retrieval_eval.json",
+    "original_sha256": "1507d579a7740bf52018dc8178255d0345f703181b9c1cd1640dabd5743591e7",
+    "note": "舊檔未記錄的條件保留未記錄；模式以 JSON 內容為準"
+  },
+  "organization": {
+    "category": "eval",
+    "title": "固定_未記錄_未記錄字_重疊未記錄_方法未記錄_單次評估",
+    "variable": "單一條件紀錄，未在檔案內比較變因",
+    "fixed": {
+      "testset": "未記錄",
+      "chunking": {}
+    },
+    "output_root": "C:\\Users\\CCAM144F\\Desktop\\RAG_VLM\\RAG_VLM\\outputs"
+  }
+}
